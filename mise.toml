@@ -1,7 +1,10 @@
 [tools]
 bun = "latest"
+calima = "latest"
+lima = "latest"
+docker-cli = "latest"
 direnv = "latest"
-dotenv = "latest"
+dotenvx = "latest"
 dprint = "latest"
 gitleaks = "latest"
 lefthook = "latest"
