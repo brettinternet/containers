@@ -1,4 +1,4 @@
-FROM bash:alpine3.19
+FROM bash:alpine3.24
 
 RUN apk --update add curl jq coreutils dumb-init
 

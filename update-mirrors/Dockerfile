@@ -1,4 +1,4 @@
-FROM bash:alpine3.19
+FROM bash:alpine3.24
 
 RUN apk --update add git curl coreutils sed gawk dumb-init
 
