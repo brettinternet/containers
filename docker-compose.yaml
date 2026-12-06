@@ -81,9 +81,8 @@ services:
     environment:
       <<: *environment
       # Add your Cloudflare credentials to .env:
-      # CF_API_TOKEN=your_token_here
-      # CF_ZONE_ID=your_zone_id_here
-      # CF_RECORD_NAME=your_record_name_here
+      # CLOUDFLARE_API_TOKEN=your_token_here
+      # CLOUDFLARE_RECORD_NAME=your_record_name_here
 
   update-mirrors:
     <<: *options
